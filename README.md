@@ -11,6 +11,13 @@
 
 Je suis étudiant à **Epitech Marseille** et je me spécialise en **DevSecOps et cybersécurité**. J'aime comprendre comment une application se construit, comment elle s'attaque, et comment automatiser sa défense. Mes projets vont du pipeline CI/CD à l'outillage de pentest, en passant par la data science.
 
+## Expérience
+
+- 🚩 **CTF de l'European Cyber Week (ECW)** à Rennes
+- 🤝 **Bénévole au KCD Provence** (Kubernetes Community Days), 2026
+- 🎤 **Exposant** sur de nombreux salons de cybersécurité
+- 🧑‍🏫 **Responsable d'ateliers CTF pour des lycéens** (2 ateliers)
+
 ## Boîte à outils
 
 | Domaine | Outils |
@@ -53,7 +60,7 @@ Méthodologie, preuves et classement OWASP Top 10 de vulnérabilités exploitée
 <td valign="top">
 
 ### ⚙️ [devsecops-api](https://github.com/LeMatt28/devsecops-api)
-API Express servant de terrain pour construire une chaîne DevSecOps complète. **En cours.**
+**Projet DevSecOps** : une API Express servant de terrain pour construire une chaîne complète, du commit au déploiement. **En cours.**
 
 `Node.js` `CI/CD`
 
