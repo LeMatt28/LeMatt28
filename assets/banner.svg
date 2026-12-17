@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Matteo Castronovo, DevSecOps et cybersécurité">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#132a46"/></linearGradient>
+  <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#38bdf8" stroke-opacity=".07"/></pattern>
+</defs>
+<style>
+  text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+  .mono{font-family:'Cascadia Code','Ubuntu Mono',Consolas,monospace}
+  .fade{animation:fade 1s ease-out both}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .line{stroke-dasharray:560;animation:draw 1.6s .4s ease-out both}
+  @keyframes draw{from{stroke-dashoffset:560}to{stroke-dashoffset:0}}
+  .node{animation:glow 5s infinite}
+  @keyframes glow{0%,30%,100%{stroke:#334d6e;fill:#0f1c30}8%,18%{stroke:#34d399;fill:#12352f}}
+  .ring{transform-origin:1010px 130px;animation:spin 30s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .check{stroke-dasharray:110;animation:tick 5s ease-in-out infinite}
+  @keyframes tick{0%{stroke-dashoffset:110}25%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:110}}
+</style>
+<rect width="1200" height="340" rx="16" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="16" fill="url(#grid)"/>
+
+<g class="fade">
+  <text x="70" y="105" font-size="52" font-weight="700" fill="#f1f5f9">Matteo Castronovo</text>
+  <text x="72" y="152" font-size="24" fill="url(#ac)" font-weight="600">DevSecOps  ·  Cybersécurité</text>
+  <text x="72" y="188" font-size="17" fill="#94a3b8">Étudiant à Epitech Marseille — à la recherche d'un stage et d'une alternance</text>
+</g>
+<path class="line" d="M72 208H630" stroke="url(#ac)" stroke-width="2" fill="none"/>
+
+<circle class="ring" cx="1010" cy="130" r="92" fill="none" stroke="#38bdf8" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 14"/>
+<path d="M1010 62l58 22v42c0 38-24 62-58 76-34-14-58-38-58-76V84z" fill="#0f1c30" stroke="url(#ac)" stroke-width="3"/>
+<path class="check" d="M984 130l19 20 35-40" fill="none" stroke="#34d399" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+<path d="M140 280H1060" stroke="#334d6e" stroke-width="2"/>
+<circle r="5" fill="#34d399"><animateMotion dur="5s" repeatCount="indefinite" path="M140 280H1060"/></circle>
+<g stroke-width="2" font-size="15" class="mono">
+  <g transform="translate(70,262)"><rect class="node" width="140" height="36" rx="18" fill="#0f1c30" stroke="#334d6e"/><text class="mono" x="70" y="23" text-anchor="middle" fill="#cbd5e1">code</text></g>
+  <g transform="translate(300,262)"><rect class="node" style="animation-delay:1s" width="140" height="36" rx="18" fill="#0f1c30" stroke="#334d6e"/><text class="mono" x="70" y="23" text-anchor="middle" fill="#cbd5e1">build</text></g>
+  <g transform="translate(530,262)"><rect class="node" style="animation-delay:2s" width="140" height="36" rx="18" fill="#0f1c30" stroke="#334d6e"/><text class="mono" x="70" y="23" text-anchor="middle" fill="#cbd5e1">test</text></g>
+  <g transform="translate(760,262)"><rect class="node" style="animation-delay:3s" width="140" height="36" rx="18" fill="#0f1c30" stroke="#334d6e"/><text class="mono" x="70" y="23" text-anchor="middle" fill="#cbd5e1">scan</text></g>
+  <g transform="translate(990,262)"><rect class="node" style="animation-delay:4s" width="140" height="36" rx="18" fill="#0f1c30" stroke="#334d6e"/><text class="mono" x="70" y="23" text-anchor="middle" fill="#cbd5e1">deploy</text></g>
+</g>
+</svg>
