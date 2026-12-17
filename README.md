@@ -29,6 +29,15 @@ Je suis étudiant à **Epitech Marseille** et je me spécialise en **DevSecOps e
 
 ## Projets mis en avant
 
+### ⏱️ [Chronolive](https://chronolive.eu), mon projet principal
+
+Service en ligne qui transforme un planning de travail en calendrier synchronisé, mis à jour automatiquement. Je l'ai conçu et je l'exploite en production, avec un environnement de test séparé.
+
+- **Sécurité** : données sensibles chiffrées, limitation de débit, sauvegardes chiffrées hors site
+- **RGPD** : registre des traitements, droit à l'effacement, aucun cookie non essentiel
+
+`FastAPI` `PostgreSQL` `React` `Docker` `nginx`
+
 <table>
 <tr>
 <td width="50%" valign="top">
