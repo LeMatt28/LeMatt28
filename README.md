@@ -89,4 +89,4 @@ Analyse du comportement d'achat e-commerce, segmentation et prédiction. Projet 
   <img src="assets/snake.svg" alt="Animation du graphe de contributions" width="100%">
 </p>
 
-<sub>Images régénérées chaque nuit par un <a href=".github/workflows/profil.yml">workflow GitHub Actions</a> aux actions épinglées par SHA.</sub>
+<sub>Statistiques calculées sur l'ensemble de mes dépôts, privés et projets d'équipe compris. Animation régénérée chaque nuit par un <a href=".github/workflows/profil.yml">workflow GitHub Actions</a> aux actions épinglées par SHA.</sub>
