@@ -7,9 +7,17 @@
   <img src="https://img.shields.io/badge/Stage_%26_alternance-ouvert-10b981?style=for-the-badge" alt="Ouvert au stage et à l'alternance">
 </p>
 
+<br>
+
+<p align="center"><img src="assets/separateur.svg" alt="" width="100%"></p>
+
 ## À propos
 
 Je suis étudiant à **Epitech Marseille** et je me spécialise en **DevSecOps et cybersécurité**. J'aime comprendre comment une application se construit, comment elle s'attaque, et comment automatiser sa défense. Mes projets vont du pipeline CI/CD à l'outillage de pentest, en passant par la data science.
+
+<br>
+
+<p align="center"><img src="assets/separateur.svg" alt="" width="100%"></p>
 
 ## Expérience
 
@@ -17,6 +25,10 @@ Je suis étudiant à **Epitech Marseille** et je me spécialise en **DevSecOps e
 - 🤝 **Bénévole au KCD Provence** (Kubernetes Community Days), 2026
 - 🎤 **Exposant** sur de nombreux salons de cybersécurité
 - 🧑‍🏫 **Responsable d'ateliers CTF pour des lycéens** (2 ateliers)
+
+<br>
+
+<p align="center"><img src="assets/separateur.svg" alt="" width="100%"></p>
 
 ## Boîte à outils
 
@@ -26,6 +38,10 @@ Je suis étudiant à **Epitech Marseille** et je me spécialise en **DevSecOps e
 | **DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) ![Tailscale](https://img.shields.io/badge/Tailscale-242424?logo=tailscale&logoColor=white) |
 | **Développement** | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) |
 | **Data** | ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) |
+
+<br>
+
+<p align="center"><img src="assets/separateur.svg" alt="" width="100%"></p>
 
 ## Projets mis en avant
 
@@ -37,6 +53,8 @@ Service en ligne qui transforme un planning de travail en calendrier synchronis�
 - **RGPD** : registre des traitements, droit à l'effacement, aucun cookie non essentiel
 
 `FastAPI` `PostgreSQL` `React` `Docker` `nginx`
+
+<br>
 
 ### 🛡️ [API sécurisée de bout en bout](https://github.com/LeMatt28/devsecops-api/tree/dev), mon projet DevSecOps
 
@@ -52,9 +70,13 @@ Je construis une API et toute la chaîne qui la protège, du code jusqu'au cloud
 
 `Node.js` `PostgreSQL` `Docker` `GitHub Actions` `AWS` `Terraform`
 
+<br>
+
 ### 🎮 SquishyLand, responsable sécurité et DevSecOps
 
 Projet de jeu mené avec un ami, où je suis responsable de la sécurité et du DevSecOps. Le dépôt est privé.
+
+<br>
 
 <table>
 <tr>
@@ -105,6 +127,10 @@ Analyse du comportement d'achat e-commerce, segmentation et prédiction. Projet 
 </tr>
 </table>
 
+<br>
+
+<p align="center"><img src="assets/separateur.svg" alt="" width="100%"></p>
+
 ## Statistiques
 
 <p align="center">
@@ -116,3 +142,8 @@ Analyse du comportement d'achat e-commerce, segmentation et prédiction. Projet 
 </p>
 
 <sub>Statistiques calculées sur l'ensemble de mes dépôts, privés et projets d'équipe compris. Animation régénérée chaque nuit par un <a href=".github/workflows/profil.yml">workflow GitHub Actions</a> aux actions épinglées par SHA.</sub>
+
+<br>
+
+<p align="center"><img src="assets/separateur.svg" alt="" width="100%"></p>
+
