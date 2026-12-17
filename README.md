@@ -52,6 +52,10 @@ Je construis une API et toute la chaîne qui la protège, du code jusqu'au cloud
 
 `Node.js` `PostgreSQL` `Docker` `GitHub Actions` `AWS` `Terraform`
 
+### 🎮 SquishyLand, responsable sécurité et DevSecOps
+
+Projet de jeu mené avec un ami, où je suis responsable de la sécurité et du DevSecOps. Le dépôt est privé.
+
 <table>
 <tr>
 <td width="50%" valign="top">
