@@ -38,6 +38,20 @@ Service en ligne qui transforme un planning de travail en calendrier synchronis�
 
 `FastAPI` `PostgreSQL` `React` `Docker` `nginx`
 
+### 🛡️ [API sécurisée de bout en bout](https://github.com/LeMatt28/devsecops-api/tree/dev), mon projet DevSecOps
+
+Je construis une API et toute la chaîne qui la protège, du code jusqu'au cloud.
+
+| Étape | Contenu | État |
+|---|---|---|
+| **Application** | Node/Express, PostgreSQL, mots de passe hachés (bcrypt), authentification JWT, rôles | ✅ En place |
+| **Conteneurs** | Docker (utilisateur non root) et Docker Compose | ✅ En place |
+| **CI** | Tests automatiques des accès avec GitHub Actions | ✅ En place |
+| **Analyse de sécurité** | Secrets, code, dépendances et images : gitleaks, Semgrep, Trivy | 🔜 À venir |
+| **Cloud** | Infrastructure AWS décrite en Terraform, contrôlée par Checkov | 🔜 À venir |
+
+`Node.js` `PostgreSQL` `Docker` `GitHub Actions` `AWS` `Terraform`
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -58,7 +72,7 @@ Outil en terminal qui interroge cinq sources (Exploit-DB, Metasploit, Nuclei, CV
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 
 ### 🧃 [Write-ups OWASP Juice Shop](https://github.com/LeMatt28/Projet_Cybersecurite_BACH_1)
 Méthodologie, preuves et classement OWASP Top 10 de vulnérabilités exploitées sur une application volontairement vulnérable.
@@ -66,17 +80,7 @@ Méthodologie, preuves et classement OWASP Top 10 de vulnérabilités exploitée
 `Burp Suite` `OWASP`
 
 </td>
-<td valign="top">
-
-### ⚙️ [devsecops-api](https://github.com/LeMatt28/devsecops-api)
-**Projet DevSecOps** : une API Express servant de terrain pour construire une chaîne complète, du commit au déploiement. **En cours.**
-
-`Node.js` `CI/CD`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
+<td width="50%" valign="top">
 
 ### 🚄 [TARDIS](https://github.com/LeMatt28/Tardis-AI)
 Analyse et prédiction des retards de trains SNCF, avec tableau de bord interactif. Projet d'équipe.
@@ -84,7 +88,9 @@ Analyse et prédiction des retards de trains SNCF, avec tableau de bord interact
 `pandas` `scikit-learn` `Streamlit`
 
 </td>
-<td valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🛒 [NEXTBUY](https://github.com/LeMatt28/Nextbuy-AI)
 Analyse du comportement d'achat e-commerce, segmentation et prédiction. Projet en binôme.
