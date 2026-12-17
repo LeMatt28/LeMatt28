@@ -78,6 +78,12 @@ Projet de jeu mené avec un ami, où je suis responsable de la sécurité et du 
 
 <br>
 
+<p align="center"><img src="assets/separateur.svg" alt="" width="100%"></p>
+
+<br>
+
+## Autres projets
+
 <table>
 <tr>
 <td width="50%" valign="top">
